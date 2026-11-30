@@ -68,3 +68,16 @@ Passwords are bcrypt hashed. JWTs use a fixed algorithm, issuer, audience, one-h
 `npm test` runs eight dependency-free unit tests covering registration, password/email validation, job validation, PDF input limits, application validation, status transitions and search escaping. They do not test an actual database, Express middleware, live browser or deployment. `npm run build` verifies the real frontend build after installation.
 
 Capture synthetic-data screenshots in `screenshots/`: homepage, search/filter, job details, saved jobs, registration, candidate application form/history, recruiter job posting, applicant pipeline, admin overview/moderation, mobile layout, GitHub and Render deployment. Never show secrets or real resumes. Add live and GitHub URLs after verification. Submit source code, screenshots and links; exclude `.env`, `node_modules`, build output and Git metadata. Company submission is separate.
+
+## Live Deployment
+
+- Website: https://auspify-careerconnect.onrender.com
+- Health API: https://auspify-careerconnect.onrender.com/api/health
+- GitHub: https://github.com/Tanishq7276/Auspify-CareerConnect
+
+CareerConnect is a full stack recruitment portal
+with candidate, recruiter and administrator roles.
+
+Frontend and backend are hosted together on Render.
+MongoDB Atlas provides persistent database storage.
+All sample job listings are fictional.
